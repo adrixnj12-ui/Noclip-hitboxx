@@ -1,0 +1,9 @@
+{
+    "geode": "6.0.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "adrixnj12.noclip-hitbox",
+    "name": "Noclip Hitbox",
+    "version": "v1.0.0",
+    "developer": "adrixnj12",
+    "description": "Noclip que muestra las hitboxes al tocarlas."
+}
